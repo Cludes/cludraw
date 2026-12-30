@@ -29,3 +29,7 @@ Needs a Cloudflare API token with Workers + Durable Objects + Pages permissions.
 - `functions/ws.js` - the Pages Function that routes `/ws` to the DO
 - `public/` - the frontend (canvas, palette, brushes, vote UI)
 - `wrangler.jsonc` - the Pages config (assets dir + DO binding)
+
+## Licence
+
+Copyright (c) 2026 Cludes. All rights reserved. This project is not open source: you may read the code and run it privately for yourself, but you may not copy, re-host, rebrand or reuse any part of it without written permission. Third-party material stays under its owners' terms. See [LICENSE](LICENSE) for the full terms.
